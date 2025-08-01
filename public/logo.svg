@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" fill="#0d0d0d"></rect>
+  <text x="50" y="65" text-anchor="middle" font-size="60" fill="#00ffff" font-family="Arial" font-weight="bold" style="text-shadow: 0 0 10px #00ffff;">
+    M
+  </text>
+</svg>
